@@ -1,0 +1,90 @@
+#working h2 {
+        font-size: 42px;
+        font-weight: 500;
+
+    }
+
+    #experience {
+    padding: 30px 0 30px 50px;
+    } 
+    #experience .tittle::before {   
+    top: -16px;
+    left: -38px;
+
+    }
+    #experience .tittle::after {
+    top: -5px;
+    left: -28px;
+    
+    }
+    #experience .tittle .linebar{
+    height: 130%;
+    border: 1px dashed;
+    color: #353535;
+    position: absolute;
+    top: 10px;
+    left: -18px ;
+    
+    }
+    #skill .details h4{
+        margin-top: 30px;
+    }
+    #skill .details a{
+        padding: 20px;
+        margin-bottom: 20px;
+    }
+    #skill .nav-tabs button{
+        padding: 30px ;
+        
+    }
+    #marketing .hero{
+        margin-left: 0 !important;
+        padding-right: 50px !important;
+    }
+   
+
+
+
+    [8:08 pm, 24/10/2025] Chat Gpt: body {
+  font-family: Arial, sans-serif;
+  background: #f7f7f7;
+  margin: 0;
+  padding: 0;
+}
+
+.about-section {
+  max-width: 1100px;
+  margin: 50px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 10px;
+}
+
+.about-header {
+  background: #fcb045;
+  text-align: center;
+  padding: 30px 20px;
+  border-radius: 10px;
+  color: #000;
+}
+
+.about-header h2 {
+  margin: 0;
+  font-size: 32px;
+}
+
+.about-header p {
+  margin-top: 10px;
+  font-size: 16px;
+}
+
+.about-content {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 30px;
+  align-items: center;
+  gap: 30…
+[8:08 pm, 24/10/2025] Chat Gpt: a {
+  color: #1a73e8;
+  text-decoration: none;
+}
